@@ -1,2 +1,2 @@
-# soil-Analysis-model
-soil analysis model bases on image data set
+# FRUIT CLASSIFIER
+model baseD on image data set
